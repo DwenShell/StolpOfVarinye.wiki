@@ -21,10 +21,13 @@ L'utilisation de Stencil Buffer et plus particulièrement des Stencil Buffer fut
 ![shaderDemo]
 
 Et ci-dessous ce trouve les code relatif au BufferR et BufferW (pour Read and Write)
+
 BufferR : 
+
 ![ShaderBufferR](https://user-images.githubusercontent.com/114059469/200172035-054633b6-d313-40d1-98f3-964a59501c57.png)
 
-BufferW : 
+BufferW :
+ 
 ![ShaderBufferW](https://user-images.githubusercontent.com/114059469/200172040-dd774511-b883-4a2e-a02e-d3a4ab67b6ce.png)
 
 ## Scriptable Object 
