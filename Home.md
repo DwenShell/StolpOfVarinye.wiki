@@ -12,4 +12,10 @@ Pour expliquer plus clairement, l'objectif du jeu était de proposer un jeu d'é
 
 # Travail de programmation
 
-Ce projet fut pour moi un nouveau défis, en parti par l'utilisation de Shader ainsi que des scriptables objects.
+Ce projet fut pour moi un nouveau défis, en parti par l'utilisation de Shader ainsi que des scriptables objects. Travail que je vais détailler plus en détail ci-dessous : 
+
+## Shader et Stencil Buffer
+
+L'utilisation de Stencil Buffer et plus particulièrement des Stencil Buffer fut très pratique dans le cadre de ce projet. En effet, j'avais pour objectif de créer une "loupe" qui permettait en regardant au travers de voir des objet invisible le reste du temps. Pour faire simple, des rayons sont émis par un objet "master" qui vont rebondir sur les objets marqués "client". Ce rebond permet alors de renvoyer l'image de l'objet et par conséquent de le voir à travers le "master qui lui est équipé d'un material transparent. L'effet final peut donc ressembler à celui ci-dessous : 
+
+[url=https://ibb.co/bWBd2X4][img]https://i.ibb.co/gjTgPJ0/shader-Demo.gif[/img][/url]
