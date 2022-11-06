@@ -18,4 +18,5 @@ Ce projet fut pour moi un nouveau défis, en parti par l'utilisation de Shader a
 
 L'utilisation de Stencil Buffer et plus particulièrement des Stencil Buffer fut très pratique dans le cadre de ce projet. En effet, j'avais pour objectif de créer une "loupe" qui permettait en regardant au travers de voir des objet invisible le reste du temps. Pour faire simple, des rayons sont émis par un objet "master" qui vont rebondir sur les objets marqués "client". Ce rebond permet alors de renvoyer l'image de l'objet et par conséquent de le voir à travers le "master qui lui est équipé d'un material transparent. L'effet final peut donc ressembler à celui ci-dessous : 
 
-![shaderDemo](https://i.ibb.co/znRf7Z3/shader-Demo.gif)
+![shaderDemo]
+
